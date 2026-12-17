@@ -42,27 +42,17 @@
       <button class="flap flap-left" id="leftFlap" aria-label="Open left invitation flap"><span class="cover-name name-left">Hashim</span></button>
       <button class="flap flap-right" id="rightFlap" aria-label="Open right invitation flap"><span class="cover-name name-right">Samiunnisa</span></button>
       <button class="seal crystal-heart" id="openButton" aria-label="Open invitation">
-<svg class="cover-gem-heart" viewBox="0 0 140 150" role="img" aria-hidden="true">
+<svg class="cover-heart-reference" viewBox="0 0 120 112" aria-hidden="true">
  <defs>
-  <linearGradient id="gemBody" x1="12%" y1="4%" x2="88%" y2="100%"><stop offset="0" stop-color="#fffaff"/><stop offset=".2" stop-color="#ffe8f5"/><stop offset=".46" stop-color="#f5b9dc"/><stop offset=".72" stop-color="#dc86bc"/><stop offset="1" stop-color="#fff0fa"/></linearGradient>
-  <linearGradient id="gemEdge" x1="0" y1="0" x2="1" y2="1"><stop stop-color="#fff"/><stop offset=".35" stop-color="#f8d7eb"/><stop offset=".7" stop-color="#bd6f9d"/><stop offset="1" stop-color="#fff4fc"/></linearGradient>
-  <linearGradient id="goldCrown" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#fff5bd"/><stop offset=".35" stop-color="#e8bd59"/><stop offset=".7" stop-color="#a86a20"/><stop offset="1" stop-color="#ffedaa"/></linearGradient>
-  <filter id="gemShadow" x="-50%" y="-50%" width="200%" height="200%"><feGaussianBlur stdDeviation="4" result="b"/><feOffset dy="4"/><feComponentTransfer><feFuncA type="linear" slope=".45"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
+  <linearGradient id="heartRed" x1="0" y1="0" x2=".78" y2="1"><stop offset="0" stop-color="#ff7770"/><stop offset=".28" stop-color="#f94a48"/><stop offset=".62" stop-color="#ed3034"/><stop offset="1" stop-color="#b91825"/></linearGradient>
+  <linearGradient id="heartRim" x1="0" y1="0" x2="0" y2="1"><stop stop-color="#ffaaa0"/><stop offset=".48" stop-color="#f04443"/><stop offset="1" stop-color="#8e1420"/></linearGradient>
+  <filter id="heartDepth" x="-45%" y="-45%" width="190%" height="190%"><feGaussianBlur in="SourceAlpha" stdDeviation="3" result="blur"/><feOffset dy="4" dx="1" result="offset"/><feComponentTransfer><feFuncA type="linear" slope=".5"/></feComponentTransfer><feMerge><feMergeNode/><feMergeNode in="SourceGraphic"/></feMerge></filter>
  </defs>
- <path d="M70 35 C55 10 12 15 10 49 C8 76 38 105 70 136 C102 105 132 76 130 49 C128 15 85 10 70 35Z" fill="url(#gemBody)" stroke="url(#gemEdge)" stroke-width="4" filter="url(#gemShadow)"/>
- <path d="M70 35 L43 29 L25 43 L48 61Z" fill="#fff" opacity=".72"/>
- <path d="M70 35 L97 29 L115 43 L92 61Z" fill="#fff8ff" opacity=".62"/>
- <path d="M25 43 L48 61 L70 35 L70 84Z" fill="#f9d8ed" opacity=".8"/>
- <path d="M115 43 L92 61 L70 35 L70 84Z" fill="#eaa9d0" opacity=".8"/>
- <path d="M48 61 L70 84 L70 136 L31 91Z" fill="#f4c6e1" opacity=".85"/>
- <path d="M92 61 L70 84 L70 136 L109 91Z" fill="#d984b7" opacity=".62"/>
- <path d="M25 43 L10 49 Q8 76 31 91 L48 61Z" fill="#fff4fb" opacity=".62"/>
- <path d="M115 43 L130 49 Q132 76 109 91 L92 61Z" fill="#d77caf" opacity=".58"/>
- <path d="M24 43 Q28 20 51 25" fill="none" stroke="#fff" stroke-width="4" stroke-linecap="round" opacity=".9"/>
- <path d="M70 35 C55 10 12 15 10 49 C8 76 38 105 70 136 C102 105 132 76 130 49 C128 15 85 10 70 35Z" fill="none" stroke="#fff8ff" stroke-width="1.6" opacity=".9"/>
- <path d="M43 18 L34 2 L59 15 L70 0 L81 15 L106 2 L97 18Z" fill="url(#goldCrown)" stroke="#a66a25" stroke-width="2" stroke-linejoin="round"/>
- <circle cx="34" cy="2" r="3.4" fill="#fff0b0"/><circle cx="70" cy="0" r="3.8" fill="#fff4c8"/><circle cx="106" cy="2" r="3.4" fill="#fff0b0"/>
- <path d="M43 18 H97 L92 25 H48Z" fill="url(#goldCrown)" stroke="#a66a25" stroke-width="1.5"/>
+ <path d="M60 104 C49 92 9 62 8 35 C7 13 23 3 40 5 C49 6 56 12 60 21 C65 12 72 6 82 5 C99 3 113 14 112 35 C111 62 71 92 60 104Z" fill="url(#heartRim)" stroke="#ffd0bb" stroke-width="2.2" filter="url(#heartDepth)"/>
+ <path d="M60 99 C48 87 13 60 12 35 C11 17 24 7 40 9 C50 10 56 18 60 27 C64 18 71 10 81 9 C97 7 109 18 108 35 C107 60 72 87 60 99Z" fill="url(#heartRed)"/>
+ <path d="M22 33 C22 20 30 13 40 14 C46 14 50 18 52 24 C44 23 37 27 33 36 C30 43 28 48 25 49 C23 44 22 39 22 33Z" fill="#ffb0a0" opacity=".72"/>
+ <path d="M70 17 C77 11 88 12 94 18 C98 22 99 28 96 33 C91 24 82 21 73 25Z" fill="#ff9b91" opacity=".7"/>
+ <path d="M18 49 C25 70 46 88 60 101" fill="none" stroke="#ffaaa0" stroke-width="1.6" opacity=".55" stroke-linecap="round"/>
 </svg>
 </button>
     </section>
