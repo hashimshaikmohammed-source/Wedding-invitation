@@ -137,3 +137,13 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 .seal small{display:none!important}
 .cover-name{font-family:'Cinzel','Cormorant Garamond',serif;font-size:clamp(29px,5.5vw,58px);font-weight:700;letter-spacing:1px;color:#ffe7a0;-webkit-text-stroke:.35px #8d5b20;text-shadow:0 1px 0 #fff7dc,0 2px 0 #e4bc69,0 3px 0 #bb8738,0 4px 0 #7d4b20,0 5px 2px #3b2415,0 0 8px #ffe7a0,0 0 14px #d9a64e;filter:drop-shadow(0 3px 3px #3a2116)}
 @media(max-width:600px){.seal{width:108px;height:124px}.crown-ornament{font-size:31px}.diamond-gem{width:70px;height:67px;margin-top:23px}.cover-name{font-size:clamp(22px,5.3vw,34px);letter-spacing:.5px}}
+
+
+/* Match the supplied name-and-heart reference: clean script names, simple glossy heart */
+.cover-name{font-family:'Great Vibes',cursive!important;font-size:clamp(39px,6.7vw,76px)!important;font-weight:400!important;letter-spacing:0!important;line-height:1.05;color:#fff0c7!important;-webkit-text-stroke:0!important;text-shadow:0 1px 0 #fff9e8,0 2px 1px #d6b66e,0 4px 4px #25150d,0 0 9px #ffe8ae,0 0 16px #d7ad5b!important;filter:drop-shadow(0 3px 3px #20130d)!important;z-index:8!important}
+.name-left,.name-right{transform:translateY(-50%)!important}
+.seal{width:120px!important;height:120px!important;border:0!important;border-radius:0!important;background:transparent!important;box-shadow:none!important;outline:0!important;filter:drop-shadow(0 3px 4px #5b1b12)!important;animation:heartSoftGlow 3.2s ease-in-out infinite!important;z-index:9!important}
+.seal:before,.seal:after{content:none!important;display:none!important}
+.cover-heart{display:block;font-family:Georgia,'Times New Roman',serif;font-size:clamp(82px,11vw,112px);font-weight:400;line-height:.9;color:#ed3434;background:linear-gradient(150deg,#ff7770 0%,#f0443e 30%,#df1f27 66%,#a90e19 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 2px 0 #ffd2b7,0 4px 5px #631c18,0 0 13px #f06b59aa;filter:drop-shadow(0 0 7px #ffb18c88)}
+@keyframes heartSoftGlow{0%,100%{filter:drop-shadow(0 2px 3px #6e241d88)}50%{filter:drop-shadow(0 3px 8px #e56c5588)}}
+@media(max-width:600px){.cover-name{font-size:clamp(30px,8vw,46px)!important}.seal{width:96px!important;height:96px!important}.cover-heart{font-size:82px}}
