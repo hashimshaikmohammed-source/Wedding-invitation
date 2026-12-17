@@ -147,3 +147,37 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 .cover-heart{display:block;font-family:Georgia,'Times New Roman',serif;font-size:clamp(82px,11vw,112px);font-weight:400;line-height:.9;color:#ed3434;background:linear-gradient(150deg,#ff7770 0%,#f0443e 30%,#df1f27 66%,#a90e19 100%);-webkit-background-clip:text;background-clip:text;-webkit-text-fill-color:transparent;text-shadow:0 2px 0 #ffd2b7,0 4px 5px #631c18,0 0 13px #f06b59aa;filter:drop-shadow(0 0 7px #ffb18c88)}
 @keyframes heartSoftGlow{0%,100%{filter:drop-shadow(0 2px 3px #6e241d88)}50%{filter:drop-shadow(0 3px 8px #e56c5588)}}
 @media(max-width:600px){.cover-name{font-size:clamp(30px,8vw,46px)!important}.seal{width:96px!important;height:96px!important}.cover-heart{font-size:82px}}
+
+
+/* Final cover correction: keep both names readable and match the supplied script-heart reference */
+#leftFlap .cover-name,#rightFlap .cover-name{
+ position:absolute!important;left:0!important;right:auto!important;top:50%!important;
+ width:100%!important;padding:0 10px!important;box-sizing:border-box!important;
+ font-family:'Great Vibes','Brush Script MT',cursive!important;
+ font-size:clamp(42px,6.4vw,72px)!important;font-weight:400!important;
+ font-style:normal!important;text-transform:none!important;letter-spacing:0!important;
+ line-height:1.12!important;white-space:nowrap!important;text-align:center!important;
+ color:#fff0c7!important;-webkit-text-fill-color:#fff0c7!important;
+ -webkit-text-stroke:0!important;
+ text-shadow:0 1px 0 #fff9e8,0 2px 1px #d7b66f,0 3px 3px #78501f,0 5px 5px #2b170f,0 0 10px #ffe6a5!important;
+ filter:drop-shadow(0 3px 3px #24140d)!important;z-index:12!important;
+}
+#leftFlap .cover-name{transform:translateY(-50%)!important}
+#rightFlap .cover-name{transform:translateY(-50%)!important}
+#openButton{z-index:20!important;width:100px!important;height:112px!important;display:flex!important;align-items:center!important;justify-content:center!important;background:transparent!important;border:0!important;box-shadow:none!important}
+#openButton .cover-heart{
+ display:block!important;position:relative!important;
+ font-family:Georgia,'Times New Roman',serif!important;
+ font-size:clamp(76px,9vw,100px)!important;font-weight:400!important;
+ line-height:1!important;color:#ed3539!important;
+ -webkit-text-fill-color:#ed3539!important;background:none!important;
+ -webkit-background-clip:border-box!important;background-clip:border-box!important;
+ text-shadow:0 1px 0 #ffd5c7,0 2px 0 #ff8a7b,0 4px 2px #9e1b20,0 6px 5px #4c1216,0 0 10px #ffb4a1,0 0 18px #ed7770!important;
+ filter:drop-shadow(0 3px 4px #54191a)!important;
+}
+#openButton:before,#openButton:after{content:none!important;display:none!important}
+@media(max-width:600px){
+ #leftFlap .cover-name,#rightFlap .cover-name{font-size:clamp(31px,8vw,47px)!important;padding:0 5px!important}
+ #openButton{width:82px!important;height:94px!important}
+ #openButton .cover-heart{font-size:76px!important}
+}
