@@ -336,3 +336,26 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 /* Preserve name placement and central heart above the floral layer */
 #leftFlap .cover-name,#rightFlap .cover-name{z-index:8!important}
 #openButton{z-index:20!important}
+
+
+/* Use the uploaded photorealistic floral double-door artwork as one continuous image */
+.flap-left,.flap-right{
+ background:linear-gradient(145deg,#fff3df,#d5a14b 45%,#fff0c8)!important;
+ border-color:#f4d88e!important;
+ box-shadow:inset 0 0 24px #fff4d888,0 0 12px #d9a34b55!important;
+}
+.flap:before{
+ content:""!important;
+ inset:10px!important;
+ border:1px solid #fff0bd!important;
+ outline:1px solid #b78035!important;
+ outline-offset:3px!important;
+ background-image:url("cover-floral-doors.webp")!important;
+ background-size:200% 100%!important;
+ background-repeat:no-repeat!important;
+ box-shadow:inset 0 0 18px #fff8!important;
+}
+#leftFlap:before{background-position:left center!important}
+#rightFlap:before{background-position:right center!important}
+#leftFlap .cover-name,#rightFlap .cover-name{z-index:8!important}
+#openButton{z-index:20!important}
