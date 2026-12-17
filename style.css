@@ -203,3 +203,23 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 .invitation .seal{opacity:1;pointer-events:auto;transition:opacity .45s ease!important}
 .invitation.open .seal{opacity:0;pointer-events:none;transition:opacity .45s ease!important}
 @media(max-width:600px){#openButton{width:100px!important;height:104px!important}#openButton .cover-heart-reference{width:94px!important;height:90px!important}}
+
+
+/* Keep cover names clear of the centre heart: anchor them toward the outer edges */
+#leftFlap .cover-name{
+ left:0!important;right:auto!important;width:100%!important;box-sizing:border-box!important;
+ text-align:right!important;padding:0 66px 0 12px!important;
+ font-size:clamp(34px,5.3vw,58px)!important;
+ transform:translateY(-50%)!important;white-space:nowrap!important;
+}
+#rightFlap .cover-name{
+ left:0!important;right:auto!important;width:100%!important;box-sizing:border-box!important;
+ text-align:left!important;padding:0 12px 0 66px!important;
+ font-size:clamp(34px,5.3vw,58px)!important;
+ transform:translateY(-50%)!important;white-space:nowrap!important;
+}
+#openButton{left:50%!important;top:50%!important;transform:translate(-50%,-50%)!important}
+@media(max-width:600px){
+ #leftFlap .cover-name{padding-right:48px!important;padding-left:5px!important;font-size:clamp(27px,7vw,39px)!important}
+ #rightFlap .cover-name{padding-left:48px!important;padding-right:5px!important;font-size:clamp(27px,7vw,39px)!important}
+}
