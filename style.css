@@ -189,3 +189,17 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 #openButton:before,#openButton:after{content:none!important;display:none!important}
 @keyframes crystalHeartGlow{0%,100%{filter:drop-shadow(0 6px 6px #49202e77) drop-shadow(0 0 8px #f6cbe288)}50%{filter:drop-shadow(0 7px 8px #49202e88) drop-shadow(0 0 15px #f6cbe2bb)}}
 @media(max-width:600px){#openButton{width:104px!important;height:118px!important}#openButton .cover-gem-heart{width:104px!important;height:118px!important}}
+
+
+/* Uploaded reference heart: glossy dimensional red heart, no jewel facets or crown */
+#openButton{width:124px!important;height:124px!important;padding:0!important;display:flex!important;align-items:center!important;justify-content:center!important;background:transparent!important;border:0!important;border-radius:0!important;box-shadow:none!important;overflow:visible!important;z-index:20!important}
+#openButton .cover-heart-reference{display:block!important;width:116px!important;height:110px!important;overflow:visible!important;filter:drop-shadow(0 4px 4px #721c2288) drop-shadow(0 0 9px #f04b4b88);animation:referenceHeartGlow 2.6s ease-in-out infinite!important;transform-origin:50% 55%}
+@keyframes referenceHeartGlow{0%,100%{filter:drop-shadow(0 4px 4px #721c2266) drop-shadow(0 0 7px #f04b4b66)}50%{filter:drop-shadow(0 4px 5px #721c2288) drop-shadow(0 0 15px #ff696988)}}
+#openButton:before,#openButton:after{content:none!important;display:none!important}
+#openButton .cover-gem-heart,#openButton .cover-heart{display:none!important}
+.invitation .flap{transition:transform 1.55s cubic-bezier(.2,.75,.2,1)!important}
+.invitation.open .flap-left{transform:rotateY(-155deg)!important}
+.invitation.open .flap-right{transform:rotateY(155deg)!important}
+.invitation .seal{opacity:1;pointer-events:auto;transition:opacity .45s ease!important}
+.invitation.open .seal{opacity:0;pointer-events:none;transition:opacity .45s ease!important}
+@media(max-width:600px){#openButton{width:100px!important;height:104px!important}#openButton .cover-heart-reference{width:94px!important;height:90px!important}}
