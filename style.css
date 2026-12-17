@@ -107,3 +107,20 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 .hint,footer{color:#805522;text-shadow:0 1px #fff8e9}
 .replay{background:linear-gradient(135deg,#b9852c,#74441a 55%,#4a241b);border-color:#f4d98b;color:#fff0c4}
 @media(max-width:600px){.cover-name{font-size:clamp(19px,4.7vw,30px);letter-spacing:1px}.seal{width:100px;height:100px}.seal:before{width:82px;height:82px}.diamond-gem{width:57px;height:54px}}
+
+
+/* First-slide pendant treatment based on the supplied reference */
+.cover-name{font-family:'Great Vibes',cursive;font-size:clamp(31px,5.8vw,62px);font-weight:600;letter-spacing:.5px;color:#ffe9a6;text-shadow:0 1px 0 #fff8df,0 2px 0 #e7c16e,0 4px 0 #b47a2d,0 6px 2px #4b2b16,0 0 10px #ffe6a0,0 0 18px #dca94e;filter:drop-shadow(0 3px 4px #3a2116)}
+.name-left,.name-right{transform:translateY(-50%)}
+.flap-left,.flap-right{background:linear-gradient(180deg,#fff1d6 0%,#e9c77d 18%,#b77c35 42%,#75421f 62%,#f0d28e 82%,#fff0c8 100%);border-color:#f4dc9d;box-shadow:inset 0 0 28px #fff4d588,inset 0 2px 14px #fff8}
+.flap:before{inset:10px;background:linear-gradient(180deg,#fff1d7 0%,#d6aa5b 22%,#9b642e 50%,#e3bd72 78%,#fff0cf 100%);border:1px solid #fff0bd;outline:1px solid #b78035;outline-offset:3px;box-shadow:inset 0 0 32px #6b3d1a44,inset 0 2px 16px #fff9}
+.seal{width:118px;height:130px;filter:drop-shadow(0 4px 10px #9a5d2466) drop-shadow(0 0 13px #f3c9dc);animation:softPendantGlow 3.2s ease-in-out infinite}
+.seal:before{width:94px;height:94px;top:25px;border:2px solid #d7ae62;border-radius:50%;background:radial-gradient(circle,#fff8 0%,#f8ddeb44 55%,transparent 72%);box-shadow:0 0 0 3px #fff0c766,0 0 14px #d9b46b66,inset 0 0 14px #fff8}
+.crown-ornament{position:absolute;z-index:3;top:-1px;left:50%;transform:translateX(-50%);font-family:Georgia,serif;font-size:34px;line-height:1;color:#f8d77e;text-shadow:0 1px 0 #fff2c2,0 2px 0 #b57a28,0 4px 3px #603913,0 0 10px #f4d27b;filter:drop-shadow(0 2px 3px #5a3519)}
+.diamond-gem{width:70px;height:66px;margin-top:8px;transform:none;clip-path:polygon(50% 94%,42% 87%,13% 59%,4% 45%,3% 32%,9% 19%,20% 11%,32% 10%,42% 16%,50% 27%,58% 16%,68% 10%,80% 11%,91% 19%,97% 32%,96% 45%,87% 59%,58% 87%);border:2px solid #fff9fc;background:linear-gradient(135deg,#fff 0%,#fff8fc 12%,#f9e4f0 25%,#f2c6df 40%,#e7a7cc 55%,#d98bb9 70%,#f5d8eb 86%,#fff 100%);box-shadow:inset 3px 3px 8px #fff,inset -5px -6px 10px #9d3f7144,0 0 0 2px #e4c27b,0 0 12px 4px #f3d2e5,0 0 24px 7px #e8bdcf66;filter:drop-shadow(0 4px 4px #63334d66)}
+.diamond-gem:before{inset:0;clip-path:inherit;background:linear-gradient(135deg,#fff 0 13%,#fff9 14% 17%,transparent 18% 43%,#fff8 44% 47%,transparent 48% 72%,#fff8 73% 76%,transparent 77%)}
+.diamond-gem:after{content:"";position:absolute;inset:9px;clip-path:inherit;background:linear-gradient(135deg,#fff9,transparent 42%,#fff7 55%,transparent 78%);mix-blend-mode:screen}
+.seal:after{top:22px;right:9px;color:#fff5d9;text-shadow:0 0 8px #fff,0 0 14px #e5c16e;opacity:.7}
+.seal small{bottom:-1px;color:#fff0c4;text-shadow:0 1px 3px #4b2030,0 0 8px #c99a48}
+@keyframes softPendantGlow{0%,100%{filter:drop-shadow(0 3px 8px #9a5d2444) drop-shadow(0 0 10px #f3c9dc66)}50%{filter:drop-shadow(0 4px 12px #9a5d2466) drop-shadow(0 0 17px #f3c9dcaa)}}
+@media(max-width:600px){.cover-name{font-size:clamp(24px,6vw,36px)}.seal{width:102px;height:112px}.seal:before{width:82px;height:82px;top:23px}.crown-ornament{font-size:29px;top:0}.diamond-gem{width:60px;height:57px;margin-top:7px}}
