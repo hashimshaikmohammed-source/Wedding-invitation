@@ -45,3 +45,16 @@ h1{font-weight:600;font-size:clamp(25px,5vw,38px);margin:0;color:#741b40;text-sh
 .replay{background:linear-gradient(135deg,#8b1d48,#4a0a2b);border:1px solid var(--gold);border-radius:30px;padding:10px 22px;color:var(--gold2);font:16px 'Cormorant Garamond',serif;cursor:pointer;box-shadow:inset 0 1px #fff5,0 4px 14px #39081855}
 footer{margin-top:auto;padding-top:30px;color:#7c3149;font-size:14px}
 @media(max-width:600px){.stage{padding-top:24px}.invitation{height:480px}.inside{grid-template-columns:.72fr 1.5fr .72fr}.panel{padding:5px}.panel p{font-size:clamp(17px,4.5vw,25px)}.center-card{margin:9px 3px;padding:6px 3px}.arch{padding:12px 3px}.seal{width:94px;height:94px}.crystal-heart:before,.crystal-heart:after{width:72px;height:72px;left:11px;top:6px}.heart-gem{font-size:53px}.event-block h3{font-size:24px}.event-block .detail{font-size:12px}.closing{font-size:12px}}
+
+/* Updated front-cover design: 3D gold names and a pink diamond pendant */
+.flap:after{content:none}
+.flap:before{inset:12px;border:1px solid #f4d68d;outline:1px solid #d8b56b77;outline-offset:5px;background:linear-gradient(145deg,#f7d9ed 0%,#a84b7c 42%,#4b0b2a 100%);box-shadow:inset 0 0 45px #30051c,inset 0 2px 18px #fff8}
+.cover-name{position:absolute;top:50%;z-index:2;display:block;width:100%;padding:0 8px;font-family:'Great Vibes',cursive;font-size:clamp(27px,5.5vw,58px);font-weight:600;letter-spacing:1px;white-space:nowrap;color:#ffe9a6;text-align:center;text-shadow:0 1px 0 #fff4d0,0 2px 0 #c58a32,0 4px 0 #87531b,0 6px 2px #32101b,0 0 12px #ffd875,0 0 24px #e9ae4b;filter:drop-shadow(0 4px 5px #270615);pointer-events:none}
+.name-left{left:0;transform:translateY(-50%) rotate(-5deg)}
+.name-right{right:0;transform:translateY(-50%) rotate(5deg)}
+.diamond-gem{position:relative;z-index:1;display:block;width:62px;height:62px;margin-top:-8px;transform:rotate(45deg);border:2px solid #fff4fc;background:linear-gradient(135deg,#fff 0%,#ffd9f0 18%,#ff8dcc 38%,#d83b91 58%,#8e145a 78%,#ffe8f7 100%);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%);box-shadow:0 0 12px #ff9bd8,0 0 26px #ff64bc,0 0 48px #f3a2d7;filter:drop-shadow(0 0 8px #ffb5df)}
+.diamond-gem:before{content:"";position:absolute;inset:8px;background:linear-gradient(135deg,#fff 0%,#fff8 20%,transparent 48%,#fff8 52%,transparent 72%);clip-path:polygon(50% 0,100% 50%,50% 100%,0 50%)}
+.seal{filter:drop-shadow(0 0 18px #ff8bcf);animation:diamondPulse 2.1s ease-in-out infinite}
+@keyframes diamondPulse{0%,100%{filter:drop-shadow(0 0 12px #ff9bd4)}50%{filter:drop-shadow(0 0 25px #ff72c4) drop-shadow(0 0 42px #f8b8df)}}
+.seal small{bottom:-2px}
+@media(max-width:600px){.cover-name{font-size:clamp(20px,5vw,32px);padding:0 3px}.diamond-gem{width:50px;height:50px}.seal{width:94px;height:94px}}
