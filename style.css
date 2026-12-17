@@ -181,3 +181,11 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
  #openButton{width:82px!important;height:94px!important}
  #openButton .cover-heart{font-size:76px!important}
 }
+
+
+/* Dimensional faceted baby-pink crystal heart with gold crown */
+#openButton{width:124px!important;height:140px!important;display:flex!important;align-items:center!important;justify-content:center!important;overflow:visible!important;background:transparent!important;border:0!important;box-shadow:none!important}
+#openButton .cover-gem-heart{display:block!important;width:124px!important;height:140px!important;overflow:visible;filter:drop-shadow(0 7px 7px #49202e88) drop-shadow(0 0 10px #f6cbe2aa);animation:crystalHeartGlow 3.4s ease-in-out infinite}
+#openButton:before,#openButton:after{content:none!important;display:none!important}
+@keyframes crystalHeartGlow{0%,100%{filter:drop-shadow(0 6px 6px #49202e77) drop-shadow(0 0 8px #f6cbe288)}50%{filter:drop-shadow(0 7px 8px #49202e88) drop-shadow(0 0 15px #f6cbe2bb)}}
+@media(max-width:600px){#openButton{width:104px!important;height:118px!important}#openButton .cover-gem-heart{width:104px!important;height:118px!important}}
