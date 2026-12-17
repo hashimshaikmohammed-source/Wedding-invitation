@@ -268,3 +268,38 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
   animation:none!important;
  }
 }
+
+
+/* Larger staggered cover names: Hashim above the heart, Samiunnisa below */
+#leftFlap .cover-name.name-left{
+ top:37%!important;
+ left:0!important;right:auto!important;width:100%!important;
+ box-sizing:border-box!important;
+ padding:0 22px!important;
+ text-align:center!important;
+ font-size:clamp(46px,6.4vw,70px)!important;
+ line-height:1.08!important;
+ transform:translateY(-50%)!important;
+ white-space:nowrap!important;
+}
+#rightFlap .cover-name.name-right{
+ top:65%!important;
+ left:0!important;right:auto!important;width:100%!important;
+ box-sizing:border-box!important;
+ padding:0 22px!important;
+ text-align:center!important;
+ font-size:clamp(46px,6.4vw,70px)!important;
+ line-height:1.08!important;
+ transform:translateY(-50%)!important;
+ white-space:nowrap!important;
+}
+@media(max-width:600px){
+ #leftFlap .cover-name.name-left{
+  top:36%!important;padding:0 14px!important;
+  font-size:clamp(30px,8vw,42px)!important;
+ }
+ #rightFlap .cover-name.name-right{
+  top:66%!important;padding:0 14px!important;
+  font-size:clamp(30px,8vw,42px)!important;
+ }
+}
