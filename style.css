@@ -476,3 +476,36 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
   0%,22%{background-position:180% 0}
   62%,100%{background-position:-120% 0}
 }
+
+
+/* Delicate champagne-gold sparkles drifting across the two floral doors */
+.flap:after{
+  content:""!important;
+  position:absolute!important;
+  inset:10px!important;
+  z-index:4!important;
+  pointer-events:none!important;
+  border:0!important;
+  border-radius:7px!important;
+  background-image:
+    radial-gradient(3px 3px at 12% 18%,#fff 0 35%,#fff8d9 48%,transparent 75%),
+    radial-gradient(2px 2px at 28% 72%,#fff8d9 0 45%,transparent 78%),
+    radial-gradient(3px 3px at 48% 34%,#fff 0 35%,#ffe6a3 52%,transparent 78%),
+    radial-gradient(2px 2px at 67% 82%,#fff6d0 0 45%,transparent 78%),
+    radial-gradient(3px 3px at 84% 24%,#fff 0 35%,#ffe6a3 52%,transparent 78%),
+    radial-gradient(2px 2px at 91% 61%,#fff8d9 0 45%,transparent 78%),
+    linear-gradient(112deg,transparent 0 27%,#fff2 36%,#fff8 39%,#fff2 42%,transparent 52%);
+  background-size:100% 100%,100% 100%,100% 100%,100% 100%,100% 100%,100% 100%,220% 100%;
+  background-position:center,center,center,center,center,center,180% 0;
+  opacity:.78;
+  animation:floralSparkleTwinkle 3.4s ease-in-out infinite, doorGlassShine 7s ease-in-out infinite;
+}
+@keyframes floralSparkleTwinkle{
+  0%,100%{opacity:.35;filter:brightness(.95)}
+  25%{opacity:.95;filter:brightness(1.35)}
+  52%{opacity:.55;filter:brightness(1.05)}
+  76%{opacity:1;filter:brightness(1.5)}
+}
+@media(prefers-reduced-motion:reduce){
+  .flap:after{animation:none!important;opacity:.65}
+}
