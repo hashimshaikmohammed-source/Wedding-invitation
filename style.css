@@ -446,3 +446,17 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 @media(prefers-reduced-motion:reduce){
   .flap:after{animation:none!important}
 }
+
+
+/* Make the Hashim (left) door match the cleaner right-door panel:
+   use the same artwork crop and remove the outer curved corner treatment. */
+#leftFlap{
+  border-radius:0!important;
+}
+#leftFlap:before{
+  border-radius:0!important;
+  background-position:72% center!important;
+}
+#leftFlap:after{
+  border-radius:0!important;
+}
