@@ -460,3 +460,19 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 #leftFlap:after{
   border-radius:0!important;
 }
+
+
+/* Remove the unwanted translucent rectangular tint at the bottom of the door artwork.
+   Keep only the soft moving highlight; do not overlay a full-panel glass gradient. */
+.flap:after{
+  background:
+    linear-gradient(112deg,transparent 0 27%,#fff2 36%,#fff8 39%,#fff2 42%,transparent 52%)!important;
+  background-size:220% 100%!important;
+  background-position:180% 0!important;
+  border:0!important;
+  box-shadow:none!important;
+}
+@keyframes doorGlassShine{
+  0%,22%{background-position:180% 0}
+  62%,100%{background-position:-120% 0}
+}
