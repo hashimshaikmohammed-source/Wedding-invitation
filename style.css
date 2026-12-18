@@ -359,3 +359,15 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 #rightFlap:before{background-position:right center!important}
 #leftFlap .cover-name,#rightFlap .cover-name{z-index:8!important}
 #openButton{z-index:20!important}
+
+
+/* Keep the floral door artwork at its natural proportions (no stretching).
+   Both flaps reveal matching halves of the same full-width door image. */
+#leftFlap:before,
+#rightFlap:before{
+  background-size:auto 100%!important;
+  background-repeat:no-repeat!important;
+  background-position:center center!important;
+}
+#leftFlap:before{background-position:left center!important}
+#rightFlap:before{background-position:right center!important}
