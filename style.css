@@ -509,3 +509,133 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 @media(prefers-reduced-motion:reduce){
   .flap:after{animation:none!important;opacity:.65}
 }
+
+
+/* Interior Nikah card — minimal botanical typography inspired by the reference */
+.nikah-inside{
+  display:flex!important;
+  align-items:center!important;
+  justify-content:center!important;
+  padding:clamp(12px,3vw,30px)!important;
+  grid-template-columns:none!important;
+  background:linear-gradient(135deg,#eee8e3 0%,#d9d1ca 48%,#f1e8df 100%)!important;
+}
+.nikah-card{
+  width:min(520px,82%)!important;
+  height:calc(100% - 18px)!important;
+  margin:0!important;
+  padding:clamp(10px,2vw,20px)!important;
+  background:#fffdfa!important;
+  border:1px solid #d8cfc4!important;
+  box-shadow:0 12px 30px #45372c33,inset 0 0 0 5px #fff!important;
+}
+.nikah-card:before{display:none!important}
+.nikah-arch{
+  width:100%!important;
+  height:100%!important;
+  padding:clamp(12px,2.5vw,25px)!important;
+  border:0!important;
+  border-radius:0!important;
+  background:#fffdfa!important;
+  box-shadow:none!important;
+  justify-content:center!important;
+}
+.botanical-mark{
+  color:#8b9184;
+  font:clamp(23px,4vw,34px) 'Cormorant Garamond',serif;
+  letter-spacing:5px;
+  margin:0 0 3px;
+}
+.welcome-script{
+  position:relative;
+  display:block;
+  width:100%;
+  margin:0 0 8px;
+  color:#504b47;
+  font:clamp(43px,7vw,68px)/1.05 'Great Vibes',cursive;
+}
+.welcome-script:before,.welcome-script:after{
+  content:"";
+  position:absolute;
+  top:58%;
+  width:17%;
+  height:1px;
+  background:#77716a;
+}
+.welcome-script:before{left:0}
+.welcome-script:after{right:0}
+.nikah-arch .tiny{
+  color:#615b55!important;
+  font:600 clamp(9px,1.45vw,12px) 'Cormorant Garamond',serif!important;
+  letter-spacing:2.5px!important;
+  margin-top:8px;
+}
+.couple-names{
+  margin:9px 0 8px!important;
+  color:#4b4641!important;
+  font:500 clamp(19px,3.6vw,34px)/1.3 'Cormorant Garamond',serif!important;
+  letter-spacing:clamp(2px,.55vw,5px)!important;
+  text-shadow:none!important;
+  filter:none!important;
+  white-space:normal;
+}
+.couple-names span{
+  color:#675b50!important;
+  font:normal .75em Georgia,serif!important;
+  text-shadow:none!important;
+  padding:0 4px;
+}
+.date-line{
+  color:#625b54;
+  font:600 clamp(11px,1.6vw,14px) 'Cormorant Garamond',serif;
+  letter-spacing:2px;
+  margin:0 0 5px;
+}
+.nikah-arch .rule{
+  color:#9b8974!important;
+  margin:7px 0 9px!important;
+  font-size:clamp(12px,2vw,17px);
+}
+.nikah-event h3{
+  margin:0 0 5px!important;
+  color:#5b5148!important;
+  font:italic 500 clamp(25px,4vw,35px) 'Cormorant Garamond',serif!important;
+  text-shadow:none!important;
+}
+.nikah-event .detail{
+  margin:5px 0!important;
+  color:#514b45!important;
+  font:clamp(12px,1.8vw,16px)/1.35 'Cormorant Garamond',serif!important;
+}
+.nikah-event .detail strong{
+  color:#514b45!important;
+  font-weight:700;
+}
+.nikah-event .detail span{color:#6c655e!important}
+.nikah-event .venue{margin-top:10px!important}
+.nikah-arch .closing{
+  max-width:390px;
+  margin:12px 0 8px!important;
+  color:#69615a!important;
+  font:italic clamp(12px,1.7vw,15px) 'Cormorant Garamond',serif!important;
+}
+.nikah-arch .with-love{
+  background:transparent!important;
+  color:#796b5d!important;
+  border:0!important;
+  border-top:1px solid #d8cec2!important;
+  border-radius:0!important;
+  padding:7px 22px 0!important;
+  box-shadow:none!important;
+  font:italic 15px 'Cormorant Garamond',serif!important;
+}
+@media(max-width:600px){
+  .nikah-inside{padding:10px!important}
+  .nikah-card{width:88%!important;height:calc(100% - 14px)!important;padding:8px!important}
+  .nikah-arch{padding:9px 7px!important}
+  .welcome-script{font-size:clamp(40px,11vw,54px)!important}
+  .couple-names{font-size:clamp(18px,5vw,25px)!important;letter-spacing:2px!important}
+  .nikah-event h3{font-size:26px!important}
+  .nikah-event .detail{font-size:13px!important}
+  .nikah-arch .closing{font-size:12px!important;margin:8px 0 5px!important}
+}
