@@ -8,3 +8,33 @@ openButton.addEventListener('click',openInvite);
 document.getElementById('leftFlap').addEventListener('click',openInvite);
 document.getElementById('rightFlap').addEventListener('click',openInvite);
 replayButton.addEventListener('click',closeInvite);
+
+
+// Live countdown to the Nikah: 29 April 2027 at 2:00 PM (India time).
+const nikahTime = new Date('2027-04-29T14:00:00+05:30').getTime();
+const countdownNodes = {
+  days: document.getElementById('countDays'),
+  hours: document.getElementById('countHours'),
+  minutes: document.getElementById('countMinutes'),
+  seconds: document.getElementById('countSeconds'),
+  message: document.getElementById('countdownMessage')
+};
+function updateNikahCountdown(){
+  if(!countdownNodes.days) return;
+  const remaining = nikahTime - Date.now();
+  if(remaining <= 0){
+    countdownNodes.days.textContent = '0';
+    countdownNodes.hours.textContent = '00';
+    countdownNodes.minutes.textContent = '00';
+    countdownNodes.seconds.textContent = '00';
+    countdownNodes.message.textContent = 'Alhamdulillah — our Nikah day has arrived!';
+    return;
+  }
+  const totalSeconds = Math.floor(remaining / 1000);
+  countdownNodes.days.textContent = Math.floor(totalSeconds / 86400);
+  countdownNodes.hours.textContent = String(Math.floor((totalSeconds % 86400) / 3600)).padStart(2,'0');
+  countdownNodes.minutes.textContent = String(Math.floor((totalSeconds % 3600) / 60)).padStart(2,'0');
+  countdownNodes.seconds.textContent = String(totalSeconds % 60).padStart(2,'0');
+}
+updateNikahCountdown();
+setInterval(updateNikahCountdown,1000);
