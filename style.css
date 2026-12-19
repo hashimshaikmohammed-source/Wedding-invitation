@@ -639,3 +639,25 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
   .nikah-event .detail{font-size:13px!important}
   .nikah-arch .closing{font-size:12px!important;margin:8px 0 5px!important}
 }
+
+
+/* Match the inside invitation surroundings to the pink-and-gold floral door cover */
+.nikah-inside{
+  background:
+    linear-gradient(135deg,rgba(255,239,226,.58),rgba(246,210,198,.48) 48%,rgba(255,239,220,.58)),
+    url("cover-floral-doors.webp") center center / cover no-repeat!important;
+}
+.nikah-card{
+  background:rgba(255,252,247,.96)!important;
+  border:1px solid #d9b77d!important;
+  box-shadow:0 12px 30px #4b251d55,inset 0 0 0 5px #fff8!important;
+}
+.nikah-arch{background:rgba(255,252,247,.98)!important}
+.couple-names{
+  color:#72502e!important;
+  font-family:'Cormorant Garamond',serif!important;
+  font-weight:600!important;
+  letter-spacing:1.5px!important;
+  text-transform:none!important;
+}
+.couple-names span{display:none!important}
