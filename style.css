@@ -1008,3 +1008,37 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 @media(prefers-reduced-motion:reduce){
   .nikah-card,.valima-card{transition:none!important}
 }
+
+/* Keep Nikah and Valima couple names in the same stacked calligraphy style */
+.nikah-names{display:flex!important;flex-direction:column!important;align-items:center!important;justify-content:center!important;color:#87502f!important;font:clamp(26px,5vw,39px)/1.02 'Great Vibes',cursive!important;letter-spacing:0!important;margin:2px 0 4px!important}
+.nikah-names small{margin:3px 0!important;color:#9d795b!important;font:italic 13px 'Cormorant Garamond',serif!important;letter-spacing:2px!important}
+/* Compact Valima layout and matching four-unit countdown */
+.valima-card{overflow:hidden!important;box-sizing:border-box!important;padding:4px!important}
+.valima-arch{box-sizing:border-box!important;height:100%!important;min-height:0!important;overflow:hidden!important;justify-content:center!important;padding:5px 9px!important;gap:0!important}
+.valima-arch .botanical-mark{font-size:18px!important;margin:0 0 1px!important}
+.valima-arch .welcome-script{font-size:clamp(29px,5vw,40px)!important;margin:0 0 1px!important}
+.valima-arch .tiny{font-size:8px!important;letter-spacing:1.2px!important;margin-top:0!important}
+.valima-title{font-size:clamp(29px,5vw,39px)!important;margin:1px 0 2px!important}
+.valima-names{font-size:clamp(24px,4.5vw,34px)!important;line-height:.94!important;margin:1px 0 3px!important}
+.valima-names small{font-size:11px!important;margin:1px 0!important}
+.valima-countdown{width:min(100%,270px)!important;max-width:270px!important;margin:3px auto 4px!important;padding:6px 3px 5px!important;border-radius:11px!important}
+.valima-countdown .countdown-heading{font-size:7px!important;letter-spacing:1.2px!important;margin:0 0 3px!important}
+.valima-countdown .countdown-grid div{min-height:30px!important}
+.valima-countdown .countdown-grid strong{font-size:clamp(18px,4.8vw,23px)!important}
+.valima-countdown .countdown-grid span{font-size:7px!important;letter-spacing:.3px!important;margin-top:2px!important}
+.valima-date-pill{width:min(100%,255px)!important;min-height:32px!important;margin:0 auto 3px!important;padding:4px 9px!important;font-size:17px!important}
+.valima-arch .rule{font-size:10px!important;margin:2px 0!important}
+.valima-arch .detail{font-size:clamp(11px,1.6vw,13px)!important;line-height:1.15!important;margin:2px 0!important}
+.valima-arch .venue{margin-top:3px!important}
+.valima-arch .closing{max-width:280px!important;font-size:9px!important;line-height:1.12!important;margin:3px 0 1px!important}
+.valima-arch .with-love{font-size:10px!important;padding:3px 12px 0!important}
+@media(max-width:600px){
+.nikah-names{font-size:clamp(25px,7vw,34px)!important;margin:1px 0 3px!important}.nikah-names small{font-size:11px!important;margin:1px 0!important}
+.valima-card{padding:3px!important}.valima-arch{padding:4px 6px!important}
+.valima-arch .welcome-script{font-size:clamp(28px,7.5vw,36px)!important}.valima-title{font-size:30px!important;margin:0 0 1px!important}
+.valima-names{font-size:clamp(22px,6.2vw,29px)!important}
+.valima-countdown{width:min(100%,242px)!important;margin:2px auto 3px!important;padding:5px 2px 4px!important}
+.valima-countdown .countdown-grid div{min-height:27px!important}.valima-countdown .countdown-grid strong{font-size:18px!important}
+.valima-date-pill{min-height:30px!important;font-size:16px!important;margin-bottom:2px!important}
+.valima-arch .detail{font-size:10px!important}.valima-arch .closing{font-size:8px!important;margin:2px 0 1px!important}
+}
