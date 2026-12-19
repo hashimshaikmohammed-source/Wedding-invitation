@@ -38,3 +38,13 @@ function updateNikahCountdown(){
 }
 updateNikahCountdown();
 setInterval(updateNikahCountdown,1000);
+
+
+// Turn between the Nikah and Valima pages like a small invitation booklet.
+const insidePages = document.querySelector('.nikah-inside');
+const toValima = document.getElementById('turnToValima');
+const toNikah = document.getElementById('turnToNikah');
+if (insidePages && toValima && toNikah) {
+  toValima.addEventListener('click', () => insidePages.classList.add('page-turned'));
+  toNikah.addEventListener('click', () => insidePages.classList.remove('page-turned'));
+}
