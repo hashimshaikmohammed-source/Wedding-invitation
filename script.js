@@ -48,3 +48,19 @@ if (insidePages && toValima && toNikah) {
   toValima.addEventListener('click', () => insidePages.classList.add('page-turned'));
   toNikah.addEventListener('click', () => insidePages.classList.remove('page-turned'));
 }
+
+/* Live Valima countdown: 30 April 2027 at 8:00 PM India time. */
+const valimaTime = new Date('2027-04-30T20:00:00+05:30').getTime();
+const valimaNodes = {days:document.getElementById('valimaDays'),hours:document.getElementById('valimaHours'),minutes:document.getElementById('valimaMinutes'),seconds:document.getElementById('valimaSeconds')};
+function updateValimaCountdown(){
+ if(!valimaNodes.days)return;
+ const remaining=valimaTime-Date.now();
+ if(remaining<=0){valimaNodes.days.textContent='0';valimaNodes.hours.textContent='00';valimaNodes.minutes.textContent='00';valimaNodes.seconds.textContent='00';return;}
+ const total=Math.floor(remaining/1000);
+ valimaNodes.days.textContent=Math.floor(total/86400);
+ valimaNodes.hours.textContent=String(Math.floor((total%86400)/3600)).padStart(2,'0');
+ valimaNodes.minutes.textContent=String(Math.floor((total%3600)/60)).padStart(2,'0');
+ valimaNodes.seconds.textContent=String(total%60).padStart(2,'0');
+}
+updateValimaCountdown();
+setInterval(updateValimaCountdown,1000);
