@@ -909,3 +909,102 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
   .nikah-event .detail{font-size:11px!important}
   .nikah-arch .closing{font-size:9px!important}
 }
+
+
+/* Two-page invitation booklet with a tactile paper-turn animation */
+.nikah-inside{perspective:1800px!important;transform-style:preserve-3d!important}
+.nikah-card,.valima-card{
+  position:absolute!important;
+  top:9px!important;
+  bottom:9px!important;
+  left:50%!important;
+  width:min(500px,90%)!important;
+  height:auto!important;
+  margin:0!important;
+  transform-style:preserve-3d!important;
+  backface-visibility:hidden!important;
+  -webkit-backface-visibility:hidden!important;
+  transition:transform 1.05s cubic-bezier(.22,.72,.18,1),box-shadow 1.05s ease!important;
+}
+.nikah-card{
+  z-index:3!important;
+  transform-origin:left center!important;
+  transform:translateX(-50%) rotateY(0deg)!important;
+  box-shadow:0 10px 24px #4b251d44, inset 0 0 0 5px #fff8!important;
+}
+.valima-card{
+  z-index:2!important;
+  transform-origin:left center!important;
+  transform:translateX(-50%) rotateY(180deg)!important;
+  background:rgba(255,252,247,.97)!important;
+  border:1px solid #d9b77d!important;
+  box-shadow:0 10px 24px #4b251d44,inset 0 0 0 5px #fff8!important;
+}
+.valima-arch{
+  background:rgba(255,252,247,.98)!important;
+  border:0!important;
+  border-radius:0!important;
+  box-shadow:none!important;
+  padding:8px 12px!important;
+}
+.nikah-inside.page-turned .nikah-card{
+  transform:translateX(-50%) rotateY(-180deg)!important;
+  z-index:2!important;
+}
+.nikah-inside.page-turned .valima-card{
+  transform:translateX(-50%) rotateY(0deg)!important;
+  z-index:3!important;
+}
+.valima-title{
+  margin:5px 0 8px!important;
+  color:#80502f!important;
+  font:italic 500 clamp(40px,7vw,58px)/1 'Cormorant Garamond',serif!important;
+  text-shadow:none!important;
+}
+.valima-names{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  color:#87502f;
+  font:clamp(26px,5vw,39px)/1.02 'Great Vibes',cursive;
+}
+.valima-names small{
+  margin:3px 0;
+  color:#9d795b;
+  font:italic 13px 'Cormorant Garamond',serif;
+  letter-spacing:2px;
+}
+.valima-date-pill{margin:12px auto 8px!important}
+.valima-arch .detail{font-size:clamp(14px,2vw,18px)!important;line-height:1.4!important;margin:8px 0!important}
+.valima-arch .venue{margin-top:13px!important}
+.valima-arch .closing{max-width:330px;margin:16px 0 10px!important;font-size:clamp(13px,1.8vw,16px)!important}
+.page-turn-button{
+  position:absolute;
+  z-index:8;
+  right:max(14px,calc((100% - 500px)/2 + 8px));
+  bottom:15px;
+  border:1px solid #d9b66f;
+  border-radius:22px;
+  padding:7px 12px;
+  color:#fff0c8;
+  background:linear-gradient(145deg,#28160f,#170d09);
+  box-shadow:0 3px 10px #4b251d44;
+  font:600 12px 'Cormorant Garamond',serif;
+  letter-spacing:.4px;
+  cursor:pointer;
+}
+.page-turn-button span{padding-left:5px;color:#e8ce91}
+.page-back-button{display:none;right:auto;left:max(14px,calc((100% - 500px)/2 + 8px))}
+.nikah-inside.page-turned .page-turn-button#turnToValima{display:none}
+.nikah-inside.page-turned .page-back-button{display:block}
+@media(max-width:600px){
+  .nikah-card,.valima-card{top:5px!important;bottom:5px!important;width:92%!important}
+  .page-turn-button{bottom:9px;font-size:10px;padding:6px 9px}
+  .valima-title{font-size:42px!important}
+  .valima-date-pill{margin:10px auto 6px!important}
+  .valima-arch .detail{font-size:13px!important}
+  .valima-arch .closing{font-size:12px!important;margin:12px 0 8px!important}
+}
+@media(prefers-reduced-motion:reduce){
+  .nikah-card,.valima-card{transition:none!important}
+}
