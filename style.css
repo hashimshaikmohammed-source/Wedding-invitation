@@ -661,3 +661,78 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
   text-transform:none!important;
 }
 .couple-names span{display:none!important}
+
+
+/* Stacked couple names and compact live Nikah countdown */
+.couple-names{
+  display:flex!important;
+  flex-direction:column!important;
+  align-items:center!important;
+  gap:0!important;
+  margin:5px 0 7px!important;
+  line-height:1.02!important;
+  font-family:'Great Vibes',cursive!important;
+  font-size:clamp(27px,5.2vw,43px)!important;
+  font-weight:400!important;
+  letter-spacing:.5px!important;
+  color:#87502f!important;
+}
+.couple-names .name-line{display:block!important}
+.couple-names .name-line:nth-child(2){
+  font:italic 500 clamp(12px,1.7vw,15px) 'Cormorant Garamond',serif!important;
+  letter-spacing:2px!important;
+  color:#9d795b!important;
+  margin:1px 0 2px;
+}
+.nikah-countdown{
+  width:min(100%,340px);
+  margin:5px auto 4px;
+  padding:7px 8px 5px;
+  border-top:1px solid #d7b98b;
+  border-bottom:1px solid #d7b98b;
+  background:linear-gradient(100deg,#fff9f2aa,#f8e5df88,#fff9f2aa);
+}
+.countdown-heading{
+  color:#8b6545;
+  font:600 9px 'Cormorant Garamond',serif;
+  letter-spacing:2px;
+  margin-bottom:5px;
+}
+.countdown-grid{
+  display:grid;
+  grid-template-columns:repeat(4,1fr);
+  gap:5px;
+}
+.countdown-grid div{
+  display:flex;
+  flex-direction:column;
+  align-items:center;
+  border-right:1px solid #d9c4a8;
+}
+.countdown-grid div:last-child{border:0}
+.countdown-grid strong{
+  color:#8b4e37;
+  font:600 clamp(17px,3vw,23px)/1 'Cormorant Garamond',serif;
+  font-variant-numeric:tabular-nums;
+}
+.countdown-grid span{
+  color:#766354;
+  font:10px 'Cormorant Garamond',serif;
+  letter-spacing:.4px;
+}
+.countdown-message{
+  margin:4px 0 0;
+  color:#927255;
+  font:italic 11px 'Cormorant Garamond',serif;
+}
+.nikah-event h3{margin-top:3px!important}
+.nikah-event .detail{margin:3px 0!important}
+.nikah-arch .closing{margin:7px 0 5px!important}
+@media(max-width:600px){
+  .couple-names{font-size:clamp(28px,8vw,38px)!important;margin:3px 0 5px!important}
+  .nikah-countdown{margin:4px auto;padding:6px 5px 4px}
+  .countdown-grid strong{font-size:19px}
+  .countdown-grid span{font-size:9px}
+  .countdown-heading{font-size:8px;letter-spacing:1.5px}
+  .nikah-arch .closing{font-size:11px!important}
+}
