@@ -1243,3 +1243,26 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 @media(prefers-reduced-motion:reduce){
   #invitation{transition:none}
 }
+
+
+/* Show a floral reverse face when the panels swing open, not mirrored cover text. */
+#invitation .flap{
+  overflow:visible !important;
+  transform-style:preserve-3d !important;
+}
+#invitation .flap:after{
+  content:"" !important;
+  display:block !important;
+  position:absolute !important;
+  inset:0 !important;
+  background:url('inside-wedding-background.webp') center / cover no-repeat !important;
+  transform:rotateY(180deg) !important;
+  backface-visibility:hidden !important;
+  opacity:1 !important;
+  animation:none !important;
+  filter:none !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  pointer-events:none !important;
+}
