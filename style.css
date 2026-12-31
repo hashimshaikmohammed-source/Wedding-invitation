@@ -1140,3 +1140,30 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
     background-position:center center !important;
   }
 }
+
+
+/* Matching floral double-door cover: one shared image split across both moving flaps */
+.flap{
+  background-image:url('wedding-door-background.webp') !important;
+  background-repeat:no-repeat !important;
+  background-size:200% 100% !important;
+  background-color:#f7c9c7 !important;
+  overflow:hidden;
+}
+.flap-left{
+  background-position:left center !important;
+}
+.flap-right{
+  background-position:right center !important;
+}
+/* Keep the existing gold inset frame, but let the new artwork show through */
+.flap:before{
+  background:transparent !important;
+  border:1px solid rgba(255,226,166,.95) !important;
+  outline:1px solid rgba(216,181,107,.48) !important;
+  box-shadow:inset 0 0 20px rgba(255,255,255,.20) !important;
+}
+/* Remove the old decorative symbol so the original names and heart remain the focus */
+.flap:after{
+  content:none !important;
+}
