@@ -1101,3 +1101,42 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 @media(prefers-reduced-motion:reduce){
   .flap:after{animation:none;opacity:.18;transform:none}
 }
+
+
+/* Soft floral interior backdrop — matched to the opened-door cover */
+.inside{
+  background:
+    linear-gradient(135deg,rgba(255,249,241,.18),rgba(255,244,238,.12)),
+    url('inside-wedding-background.webp') center center / cover no-repeat !important;
+  background-color:#f8e2dc !important;
+  box-shadow:
+    inset 0 0 0 5px rgba(255,255,255,.78),
+    inset 0 0 42px rgba(198,145,91,.22),
+    0 10px 32px rgba(91,49,37,.24) !important;
+}
+.inside:after{
+  inset:9px !important;
+  border:1px solid rgba(191,143,69,.88) !important;
+  box-shadow:inset 0 0 22px rgba(194,145,84,.16) !important;
+}
+.nikah-card,.valima-card{
+  background:rgba(255,250,244,.88) !important;
+  border:1px solid rgba(201,157,86,.9) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.98),
+    inset 0 0 0 5px rgba(255,255,255,.58),
+    0 12px 28px rgba(91,49,37,.20) !important;
+}
+.nikah-card .arch,.valima-card .arch{
+  background:linear-gradient(145deg,rgba(255,253,247,.92),rgba(255,242,237,.86)) !important;
+  border-color:rgba(202,158,83,.82) !important;
+  box-shadow:
+    inset 0 1px 0 rgba(255,255,255,.98),
+    inset 0 0 26px rgba(255,255,255,.66),
+    0 0 18px rgba(213,174,111,.10) !important;
+}
+@media(max-width:600px){
+  .inside{
+    background-position:center center !important;
+  }
+}
