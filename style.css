@@ -1167,3 +1167,28 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 .flap:after{
   content:none !important;
 }
+
+
+/* Richer, brighter rose-pink finish and a clean centre join */
+.flap{
+  border-top:2px solid var(--gold) !important;
+  border-bottom:2px solid var(--gold) !important;
+  background-image:
+    linear-gradient(135deg,rgba(255,118,151,.18),rgba(255,190,166,.10) 48%,rgba(198,55,102,.14)),
+    url('wedding-door-background.webp') !important;
+  background-blend-mode:color,normal !important;
+  box-shadow:inset 0 0 42px rgba(255,224,176,.36),inset 0 0 12px rgba(255,255,255,.24) !important;
+}
+.flap-left{
+  border-left:2px solid var(--gold) !important;
+  border-right:0 !important;
+  background-position:center,left center !important;
+}
+.flap-right{
+  border-right:2px solid var(--gold) !important;
+  border-left:0 !important;
+  background-position:center,right center !important;
+}
+/* Keep the central join slim and free of a gold divider */
+.flap-left:before{border-right:0 !important;outline-offset:4px !important}
+.flap-right:before{border-left:0 !important;outline-offset:4px !important}
