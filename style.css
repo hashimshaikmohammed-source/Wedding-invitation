@@ -1192,3 +1192,54 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
 /* Keep the central join slim and free of a gold divider */
 .flap-left:before{border-right:0 !important;outline-offset:4px !important}
 .flap-right:before{border-left:0 !important;outline-offset:4px !important}
+
+
+/* Handle-free floral cover: the supplied artwork already includes both names and its heart.
+   Split it at the exact centre, keeping the original button and 3D door animation. */
+#invitation{
+  transition:height .75s cubic-bezier(.2,.75,.2,1);
+}
+#invitation:not(.open){
+  height:min(517.8px,52.9vw);
+}
+#invitation .flap{
+  background-image:url('wedding-door-handle-free.webp') !important;
+  background-repeat:no-repeat !important;
+  background-size:200% 100% !important;
+  background-blend-mode:normal !important;
+  border:0 !important;
+  border-radius:0 !important;
+  box-shadow:none !important;
+  padding:0 !important;
+}
+#invitation #leftFlap{background-position:left center !important}
+#invitation #rightFlap{background-position:right center !important}
+#invitation .flap:before,#invitation .flap:after{
+  content:none !important;
+  display:none !important;
+}
+#invitation .flap .cover-name{
+  visibility:hidden !important;
+  animation:none !important;
+}
+#invitation #openButton{
+  top:46% !important;
+  left:50% !important;
+  width:max(44px,13%) !important;
+  height:max(44px,20%) !important;
+  transform:translate(-50%,-50%) !important;
+  animation:none !important;
+  filter:none !important;
+}
+#invitation #openButton .cover-heart-reference{
+  visibility:hidden !important;
+  animation:none !important;
+}
+#invitation #openButton:focus-visible,
+#invitation .flap:focus-visible{
+  outline:3px solid #fff4c8 !important;
+  outline-offset:-4px !important;
+}
+@media(prefers-reduced-motion:reduce){
+  #invitation{transition:none}
+}
