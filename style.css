@@ -1267,126 +1267,107 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
   pointer-events:none !important;
 }
 
-
-/* Animated floral light, fine gold edging, and a warm reveal. */
-#invitation .flap{
-  --rose-x:70%;
-  --petal-x:82%;
-  --edge-gold:rgba(218,160,57,.95);
-  box-shadow:inset 0 0 0 1px var(--edge-gold),inset 0 0 0 2px rgba(255,240,180,.45)!important;
-}
-#invitation #rightFlap{
-  --rose-x:30%;
-  --petal-x:18%;
+/* Glossy lacquer finish with a softly moving reflection, no separate flower glow,
+   centre divider or opening flash. */
+@property --door-reflection-position{
+  syntax:"<percentage>";
+  inherits:false;
+  initial-value:-150%;
 }
 #invitation .flap:before{
   content:""!important;
   display:block!important;
   position:absolute!important;
   inset:0!important;
-  border:1px solid #e4be61!important;
-  border-image:none!important;
+  border:0!important;
   border-radius:0!important;
   outline:none!important;
-  background:
-    radial-gradient(ellipse 23% 19% at var(--rose-x) 21%,rgba(255,208,226,.44),rgba(255,166,193,.15) 46%,transparent 78%),
-    radial-gradient(ellipse 24% 20% at var(--rose-x) 66%,rgba(255,210,219,.48),rgba(255,168,197,.17) 46%,transparent 77%),
-    radial-gradient(ellipse 13% 11% at var(--petal-x) 34%,rgba(255,245,208,.64),transparent 79%),
-    radial-gradient(ellipse 13% 11% at var(--petal-x) 76%,rgba(255,235,193,.48),transparent 77%),
-    radial-gradient(circle at 24% 15%,#fff9d6 0 1px,rgba(255,224,153,.6) 2px,transparent 6px),
-    radial-gradient(circle at 48% 44%,#fff9d6 0 1px,rgba(255,228,170,.65) 2px,transparent 7px),
-    radial-gradient(circle at 14% 82%,#fff9d6 0 1px,rgba(255,228,170,.5) 2px,transparent 6px)!important;
-  background-size:100% 100%!important;
-  background-position:center!important;
-  box-shadow:inset 0 0 7px rgba(255,227,150,.45)!important;
+  background-image:
+    linear-gradient(112deg,transparent 29%,rgba(255,255,255,.04) 36%,rgba(255,251,233,.42) 46%,rgba(255,255,255,.25) 49%,rgba(255,241,217,.08) 54%,transparent 64%),
+    linear-gradient(155deg,rgba(255,255,249,.16) 0%,rgba(255,255,255,.04) 25%,transparent 54%,rgba(140,44,54,.06) 100%)!important;
+  background-size:270% 100%,100% 100%!important;
+  background-position:var(--door-reflection-position) center,center!important;
+  background-repeat:no-repeat!important;
+  box-shadow:inset 0 1px 1px rgba(255,255,255,.78),inset 0 -4px 10px rgba(93,32,31,.08)!important;
   transform:translateZ(1px)!important;
   backface-visibility:hidden!important;
   pointer-events:none!important;
   z-index:3!important;
-  animation:weddingPetalGlow 3.8s ease-in-out infinite!important;
+  animation:royalLacquerShine 6.7s ease-in-out infinite!important;
 }
-#invitation #rightFlap:before{animation-delay:-1.65s!important}
-@keyframes weddingPetalGlow{
-  0%,100%{opacity:.38}
-  50%{opacity:1}
+#invitation #rightFlap:before{animation-delay:.48s!important}
+@keyframes royalLacquerShine{
+  0%,12%{--door-reflection-position:-150%}
+  54%,100%{--door-reflection-position:250%}
 }
-/* A second thin gold frame on the reverse, so the open doors are edged too. */
 #invitation .flap:after{
-  border:1px solid #d8ad51!important;
-  border-image:none!important;
-  box-shadow:inset 0 0 0 1px rgba(255,242,183,.5),inset 0 0 11px rgba(255,227,150,.35)!important;
   transform:rotateY(180deg) translateZ(1px)!important;
 }
-/* Illuminate the printed heart without doubling or moving the artwork. */
-#invitation #openButton:before{
+/* The original jewel is lifted above the image as a responsive, beveled 3D seal.
+   Its cropped artwork exactly matches the closed doors underneath. */
+@property --raised-heart-scale{
+  syntax:"<number>";
+  inherits:true;
+  initial-value:1.035;
+}
+@property --raised-heart-glow{
+  syntax:"<number>";
+  inherits:true;
+  initial-value:.42;
+}
+#invitation #openButton{
+  top:46.33%!important;
+  width:max(44px,13.28%)!important;
+  height:max(44px,21.04%)!important;
+  --heart-shape:polygon(50% 18%,44% 12%,38% 8%,31% 6%,24% 6%,17% 9%,11% 14%,7% 20%,5.5% 28%,6% 35%,8.5% 42%,13% 50%,20% 58%,28% 66%,38% 78%,50% 94%,62% 78%,72% 66%,80% 58%,87% 50%,91.5% 42%,94% 35%,94.5% 28%,93% 20%,89% 14%,83% 9%,76% 6%,69% 6%,62% 8%,56% 12%);
+  filter:drop-shadow(0 3px 2px rgba(100,21,40,.55)) drop-shadow(0 0 9px rgba(255,172,126,var(--raised-heart-glow))) drop-shadow(0 0 18px rgba(255,92,149,var(--raised-heart-glow)))!important;
+  animation:raisedJewelPulse 2.65s ease-in-out infinite!important;
+}
+#invitation #openButton:before,#invitation #openButton:after{
   content:""!important;
   display:block!important;
   position:absolute!important;
-  inset:-24% -28%!important;
-  width:auto!important;
-  height:auto!important;
+  left:50%!important;
+  top:50%!important;
+  right:auto!important;
+  bottom:auto!important;
+  width:min(122.18px,12.4832vw)!important;
+  height:min(108.9px,11.122vw)!important;
+  padding:0!important;
   border:0!important;
-  border-radius:50%!important;
-  background:radial-gradient(ellipse at 50% 50%,rgba(255,235,208,.32) 0%,rgba(255,185,200,.26) 34%,rgba(255,227,146,.62) 49%,rgba(255,189,149,.22) 59%,transparent 75%)!important;
+  border-radius:0!important;
+  outline:none!important;
   box-shadow:none!important;
+  clip-path:var(--heart-shape);
+  transform:translate(-50%,-50%) scale(var(--raised-heart-scale))!important;
+  transform-origin:center;
   pointer-events:none!important;
-  animation:weddingHeartRadiance 2.35s ease-in-out infinite!important;
-  transform-origin:center!important;
+}
+#invitation #openButton:before{
+  background-image:url('wedding-door-handle-free.webp')!important;
+  background-repeat:no-repeat!important;
+  background-size:753.153% 475.253%!important;
+  background-position:50% 45.3567%!important;
+  animation:none!important;
+  z-index:1;
 }
 #invitation #openButton:after{
-  content:""!important;
-  display:block!important;
-  position:absolute!important;
-  inset:4% 8%!important;
-  width:auto!important;
-  height:auto!important;
-  border:0!important;
-  border-radius:50%!important;
   background:
-    radial-gradient(ellipse at 24% 24%,rgba(255,255,243,.85),rgba(255,202,210,.2) 15%,transparent 28%),
-    radial-gradient(ellipse at 75% 25%,rgba(255,245,222,.52),transparent 24%)!important;
-  box-shadow:none!important;
-  pointer-events:none!important;
-  animation:weddingHeartRadiance 2.35s ease-in-out infinite!important;
+    radial-gradient(ellipse at 29% 23%,rgba(255,255,255,.5),rgba(255,230,231,.13) 13%,transparent 29%),
+    linear-gradient(135deg,rgba(255,255,255,.21) 0%,transparent 40%,transparent 68%,rgba(105,0,22,.23) 100%)!important;
+  background-size:100% 100%!important;
+  opacity:var(--raised-heart-glow);
+  animation:none!important;
+  z-index:2;
 }
-@keyframes weddingHeartRadiance{
-  0%,100%{opacity:.24;transform:scale(.94)}
-  46%{opacity:.88;transform:scale(1.12)}
-  64%{opacity:.56;transform:scale(1.04)}
+@keyframes raisedJewelPulse{
+  0%,100%{--raised-heart-scale:1.035;--raised-heart-glow:.35}
+  45%{--raised-heart-scale:1.075;--raised-heart-glow:.88}
+  66%{--raised-heart-scale:1.045;--raised-heart-glow:.58}
 }
-/* A narrow central beam opens into a soft golden-white bloom and fades away. */
-#invitation:after{
-  content:"";
-  position:absolute;
-  inset:-5%;
-  background:
-    radial-gradient(ellipse at 50% 48%,rgba(255,255,248,.94) 0%,rgba(255,246,210,.65) 14%,rgba(255,213,130,.28) 36%,transparent 67%),
-    linear-gradient(90deg,transparent 38%,rgba(255,218,139,.38) 47%,rgba(255,255,240,.92) 50%,rgba(255,218,139,.38) 53%,transparent 62%);
-  opacity:0;
-  pointer-events:none;
-  z-index:21;
-  transform:scaleX(.04);
-  transform-origin:center;
-}
-#invitation.open:after{
-  animation:weddingDoorLightReveal 1.65s cubic-bezier(.2,.7,.25,1) both;
-}
-@keyframes weddingDoorLightReveal{
-  0%{opacity:0;transform:scaleX(.04)}
-  16%{opacity:.88;transform:scaleX(.16)}
-  35%{opacity:.66;transform:scaleX(.85)}
-  65%{opacity:.24;transform:scaleX(1.1)}
-  100%{opacity:0;transform:scaleX(1.15)}
-}
-#invitation.open .inside{
-  box-shadow:inset 0 0 0 5px rgba(255,255,255,.78),inset 0 0 42px rgba(255,220,154,.42),0 0 25px rgba(255,220,142,.4),0 10px 32px rgba(91,49,37,.24)!important;
-}
+#invitation.open #openButton{animation:none!important}
 @media(prefers-reduced-motion:reduce){
-  #invitation .flap:before,#invitation #rightFlap:before,
-  #invitation #openButton:before,#invitation #openButton:after{
+  #invitation .flap:before,#invitation #rightFlap:before,#invitation #openButton{
     animation:none!important;
-    opacity:.55;
-    transform:none;
   }
-  #invitation.open:after{animation:none;opacity:0}
 }
