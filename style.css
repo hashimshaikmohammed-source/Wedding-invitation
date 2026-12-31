@@ -1392,3 +1392,122 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
   pointer-events:none;
   transition:opacity .16s ease,visibility 0s linear .16s!important;
 }
+
+
+/* Living petals — animate the original floral artwork in feathered, accurately
+   registered bloom layers. The heart, hinges and interior remain untouched. */
+#invitation .living-flora{
+  position:absolute;
+  inset:0;
+  display:block;
+  overflow:hidden;
+  pointer-events:none;
+  backface-visibility:hidden;
+  transform:translateZ(.5px);
+  z-index:2;
+}
+#invitation .living-bloom{
+  position:absolute;
+  display:block;
+  left:var(--bloom-x);
+  top:var(--bloom-y);
+  width:31.1005%;
+  height:27.6302%;
+  transform:translate(-50%,-50%);
+  transform-origin:50% 72%;
+  background-image:url('wedding-door-handle-free.webp');
+  background-repeat:no-repeat;
+  background-size:643.0769% 361.9231%;
+  background-position:var(--crop-x) var(--crop-y);
+  -webkit-mask-image:radial-gradient(ellipse at center,#000 0 48%,rgba(0,0,0,.95) 60%,transparent 88%);
+  mask-image:radial-gradient(ellipse at center,#000 0 48%,rgba(0,0,0,.95) 60%,transparent 88%);
+  animation:livingRoseBreath 6.8s ease-in-out infinite;
+}
+#invitation #leftFlap .bloom-upper{--bloom-x:70.69%;--bloom-y:23.38%;--crop-x:32.6487%;--crop-y:13.2159%;animation-delay:-.8s}
+#invitation #leftFlap .bloom-lower{--bloom-x:68.78%;--bloom-y:65.36%;--crop-x:31.5156%;--crop-y:71.2188%;animation-delay:-3.5s}
+#invitation #rightFlap .bloom-upper{--bloom-x:29.31%;--bloom-y:23.38%;--crop-x:67.3513%;--crop-y:13.2159%;animation-delay:-2.5s}
+#invitation #rightFlap .bloom-lower{--bloom-x:30.38%;--bloom-y:65.36%;--crop-x:67.9887%;--crop-y:71.2188%;animation-delay:-5.1s}
+@keyframes livingRoseBreath{
+  0%,100%{transform:translate(-50%,-50%) rotate(-.65deg) scale(1.004);filter:brightness(1.015) saturate(1.015)}
+  30%{transform:translate(-50%,-50%) rotate(.85deg) scale(1.025);filter:brightness(1.095) saturate(1.03)}
+  58%{transform:translate(-50%,-50%) rotate(-.35deg) scale(1.015);filter:brightness(1.035) saturate(1.02)}
+  78%{transform:translate(-50%,-50%) rotate(.55deg) scale(1.02);filter:brightness(1.065) saturate(1.025)}
+}
+/* Small rose petals roll and wander in different directions and at different speeds. */
+#invitation .living-petal{
+  position:absolute;
+  display:block;
+  width:clamp(5px,1.05vw,14px);
+  aspect-ratio:1.45;
+  left:var(--x);
+  top:-9%;
+  border-radius:80% 23% 75% 42%;
+  background:radial-gradient(ellipse at 28% 24%,#fff0e8 0%,#ffc6d1 25%,#e98ba8 65%,#cb547e 100%);
+  box-shadow:0 1px 2px rgba(120,35,55,.15),inset 0 1px 1px rgba(255,240,230,.65);
+  opacity:0;
+  animation:livingPetalDrift var(--fall) linear var(--wait) infinite;
+  z-index:2;
+}
+#invitation .living-petal:nth-of-type(even){
+  width:clamp(4px,.78vw,10px);
+  background:radial-gradient(ellipse at 32% 25%,#fff9e9 0%,#ffe2dc 32%,#f0a4bb 70%,#d46488 100%);
+}
+@keyframes livingPetalDrift{
+  0%{top:-8%;left:var(--x);opacity:0;transform:rotate(var(--turn)) rotateY(35deg) scale(.8)}
+  12%{opacity:.62}
+  28%{top:24%;left:calc(var(--x) + var(--drift) * .35);transform:rotate(calc(var(--turn) + 70deg)) rotateY(8deg) scale(1)}
+  52%{top:53%;left:calc(var(--x) + var(--drift) * .75);opacity:.48;transform:rotate(calc(var(--turn) + 150deg)) rotateY(60deg) scale(.88)}
+  76%{top:83%;left:calc(var(--x) + var(--drift) * .6);opacity:.58;transform:rotate(calc(var(--turn) + 215deg)) rotateY(12deg) scale(.96)}
+  100%{top:106%;left:calc(var(--x) + var(--drift));opacity:0;transform:rotate(calc(var(--turn) + 285deg)) rotateY(45deg) scale(.78)}
+}
+/* Very fine curved highlights travel like a passing breeze, not a solid stripe. */
+#invitation .living-breeze{
+  position:absolute;
+  display:block;
+  width:85%;
+  height:17%;
+  left:-90%;
+  top:27%;
+  border-radius:50%;
+  border-top:1px solid rgba(255,248,224,.68);
+  box-shadow:0 -1px 3px rgba(255,228,173,.2);
+  opacity:0;
+  filter:blur(.35px);
+  animation:livingAirFlow 9s ease-in-out infinite;
+}
+#invitation .breeze-two{top:69%;height:12%;animation-delay:-4.5s;animation-duration:11.4s}
+#invitation #rightFlap .breeze-one{animation-delay:-3s}
+#invitation #rightFlap .breeze-two{animation-delay:-8s}
+@keyframes livingAirFlow{
+  0%,18%{left:-90%;opacity:0;transform:rotate(-13deg) scaleY(.8)}
+  35%{opacity:.46}
+  63%{opacity:.25;transform:rotate(9deg) scaleY(1.15)}
+  88%,100%{left:112%;opacity:0;transform:rotate(15deg) scaleY(.7)}
+}
+#invitation .living-glints{
+  position:absolute;
+  display:block;
+  inset:0;
+  background:
+    radial-gradient(circle at 68% 20%,#fffdf1 0 1px,rgba(255,240,184,.76) 1.5px,transparent 5px),
+    radial-gradient(circle at 79% 35%,#fffdf1 0 1px,rgba(255,227,185,.65) 2px,transparent 6px),
+    radial-gradient(circle at 67% 68%,#fffdf1 0 1px,rgba(255,224,174,.65) 2px,transparent 7px),
+    radial-gradient(circle at 19% 82%,#fffdf1 0 1px,rgba(255,225,181,.60) 2px,transparent 5px);
+  animation:livingFlowerGlints 4.7s ease-in-out infinite;
+}
+#invitation #rightFlap .living-glints{transform:scaleX(-1);animation-delay:-2.1s}
+@keyframes livingFlowerGlints{
+  0%,100%{opacity:.12}
+  43%{opacity:.85}
+  68%{opacity:.32}
+}
+/* The decorative layers stay out of the way during the actual door swing. */
+#invitation.open .living-flora{opacity:0;transition:opacity .35s ease}
+#invitation:not(.open) .living-flora{opacity:1;transition:opacity .5s ease .8s}
+@media(prefers-reduced-motion:reduce){
+  #invitation .living-bloom,#invitation .living-petal,#invitation .living-breeze,#invitation .living-glints{
+    animation:none!important;
+  }
+  #invitation .living-bloom,#invitation .living-petal,#invitation .living-breeze{visibility:hidden}
+  #invitation .living-glints{opacity:.25}
+}
