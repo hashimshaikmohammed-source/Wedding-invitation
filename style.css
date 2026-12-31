@@ -1511,3 +1511,99 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
   #invitation .living-bloom,#invitation .living-petal,#invitation .living-breeze{visibility:hidden}
   #invitation .living-glints{opacity:.25}
 }
+
+
+/* Compact phone layout: preserve the full landscape cover and size the opened
+   booklet to the available viewport, with room for controls and legible text. */
+@media(max-width:700px){
+  body{overflow-x:hidden}
+  .stage{
+    min-height:100vh;
+    min-height:100svh;
+    padding:12px 8px 10px;
+    overflow-x:clip;
+  }
+  .stage .eyebrow{font-size:16px;line-height:1.35;letter-spacing:.5px;margin:0 0 5px}
+  .stage h1{font-size:clamp(23px,6.2vw,30px);line-height:1.08;max-width:100%;margin:0}
+  .stage .intro{font-size:14px;line-height:1.2;margin:5px 0 13px}
+  #invitation{
+    width:94vw;
+    max-width:100%;
+    filter:drop-shadow(0 13px 17px rgba(107,59,31,.34))!important;
+  }
+  #invitation:not(.open){height:52.9vw}
+  #invitation.open{
+    height:clamp(440px,calc(100svh - 175px),470px);
+  }
+  #invitation .inside{border-width:2px!important;border-radius:9px!important;padding:5px!important}
+  #invitation .inside:after{inset:5px!important;border-radius:5px}
+  #invitation .nikah-card,#invitation .valima-card{
+    top:6px!important;
+    bottom:6px!important;
+    width:calc(100% - 16px)!important;
+    padding:4px!important;
+    min-width:0!important;
+  }
+  #invitation .nikah-arch,#invitation .valima-arch{
+    padding:5px 8px 37px!important;
+    gap:0!important;
+    justify-content:center!important;
+    box-sizing:border-box!important;
+  }
+  #invitation .arch .botanical-mark{font-size:16px!important;line-height:1!important;margin:0 0 2px!important}
+  #invitation .arch .welcome-script{font-size:clamp(30px,9vw,38px)!important;line-height:1.04!important;margin:0 0 2px!important}
+  #invitation .arch .tiny{font-size:9px!important;line-height:1.15!important;letter-spacing:1.15px!important;margin:1px 0 2px!important}
+  #invitation .nikah-names,#invitation .valima-names{
+    font-size:clamp(25px,7.5vw,32px)!important;
+    line-height:.98!important;
+    margin:1px 0 4px!important;
+  }
+  #invitation .valima-names small{font-size:11px!important;line-height:1.1!important;margin:0!important}
+  #invitation .valima-title{font-size:27px!important;line-height:1!important;margin:1px 0 2px!important}
+  #invitation .nikah-countdown{
+    width:min(100%,285px)!important;
+    max-width:285px!important;
+    margin:3px auto 5px!important;
+    padding:5px 4px!important;
+    border-radius:10px!important;
+  }
+  #invitation .countdown-heading{font-size:9px!important;letter-spacing:.65px!important;margin:0 0 2px!important}
+  #invitation .countdown-grid div{min-height:34px!important}
+  #invitation .countdown-grid strong{font-size:clamp(19px,5.8vw,24px)!important}
+  #invitation .countdown-grid span{font-size:8px!important;letter-spacing:.2px!important;margin-top:2px!important}
+  #invitation .nikah-date-pill{
+    width:min(100%,255px)!important;
+    min-height:32px!important;
+    font-size:17px!important;
+    margin:0 auto 3px!important;
+    padding:4px 8px!important;
+  }
+  #invitation .arch .rule{font-size:10px!important;line-height:1.05!important;margin:2px 0!important}
+  #invitation .nikah-event h3{font-size:20px!important;line-height:1.1!important;margin:0 0 2px!important}
+  #invitation .arch .detail{font-size:13px!important;line-height:1.16!important;margin:2px 0!important}
+  #invitation .arch .venue{margin-top:3px!important}
+  #invitation .arch .closing{max-width:280px!important;font-size:11.5px!important;line-height:1.15!important;margin:4px 0 3px!important}
+  #invitation .arch .with-love{font-size:11px!important;line-height:1.15!important;padding:3px 12px 0!important}
+  #invitation .page-turn-button{
+    bottom:9px;
+    left:50%;
+    right:auto;
+    transform:translateX(-50%);
+    white-space:nowrap;
+    min-height:32px;
+    padding:7px 13px;
+    font-size:12px;
+  }
+  .stage .hint{margin:12px 0 6px;font-size:14px;line-height:1.2}
+  .stage .replay{min-height:36px;padding:7px 19px;font-size:14px;line-height:1.2}
+  .stage footer{margin-top:12px;padding-top:0;font-size:12px;line-height:1.2}
+}
+/* Short phones may scroll vertically rather than crop the wedding details. */
+@media(max-width:700px) and (max-height:650px){
+  .stage{padding-top:8px;padding-bottom:8px}
+  .stage .eyebrow{font-size:15px;margin-bottom:3px}
+  .stage h1{font-size:23px}
+  .stage .intro{margin:4px 0 9px;font-size:13px}
+  .stage .hint{margin:9px 0 4px}
+  .stage footer{margin-top:8px}
+}
