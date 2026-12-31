@@ -1371,3 +1371,24 @@ h1{color:#80501c;text-shadow:0 1px #fff8e9,1px 2px 0 #e9c878,2px 4px 10px #75451
     animation:none!important;
   }
 }
+
+
+/* Rejoin the raised seal only after the 3D door swing has finished.
+   The original heart is already printed across the two moving panels. */
+#invitation{
+  --door-swing-time:1.55s;
+}
+#invitation .flap{
+  transition:transform var(--door-swing-time) cubic-bezier(.2,.75,.2,1)!important;
+}
+#invitation:not(.open) #openButton{
+  opacity:1;
+  visibility:visible!important;
+  transition:opacity .20s ease var(--door-swing-time),visibility 0s linear var(--door-swing-time)!important;
+}
+#invitation.open #openButton{
+  opacity:0;
+  visibility:hidden!important;
+  pointer-events:none;
+  transition:opacity .16s ease,visibility 0s linear .16s!important;
+}
